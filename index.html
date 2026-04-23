@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>La Preciosa Salon &amp; Academy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#dda7a2",
+                    "inverse-on-surface": "#f2f0ee",
+                    "on-surface": "#1b1c1b",
+                    "surface-dim": "#dbdad8",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#261900",
+                    "primary": "#7e534f",
+                    "on-primary-container": "#633b38",
+                    "surface-container-high": "#eae8e6",
+                    "on-error-container": "#93000a",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#c5afac",
+                    "on-error": "#ffffff",
+                    "tertiary": "#6c5a58",
+                    "background": "#fbf9f7",
+                    "tertiary-fixed-dim": "#d8c1be",
+                    "error": "#ba1a1a",
+                    "surface-container": "#efedec",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#30302f",
+                    "on-tertiary-container": "#524240",
+                    "on-surface-variant": "#514442",
+                    "primary-fixed": "#ffdad6",
+                    "surface-tint": "#7e534f",
+                    "surface-container-highest": "#e4e2e0",
+                    "secondary-fixed-dim": "#e9c176",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#311210",
+                    "on-primary-fixed-variant": "#643c39",
+                    "surface": "#fbf9f7",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "outline": "#837472",
+                    "surface-bright": "#fbf9f7",
+                    "primary-fixed-dim": "#f1b9b4",
+                    "secondary-fixed": "#ffdea5",
+                    "on-tertiary-fixed": "#251817",
+                    "surface-variant": "#e4e2e0",
+                    "tertiary-fixed": "#f5ddda",
+                    "outline-variant": "#d5c2c0",
+                    "surface-container-low": "#f5f3f1",
+                    "inverse-primary": "#f1b9b4",
+                    "on-secondary-container": "#785a1a",
+                    "secondary-container": "#fed488",
+                    "on-tertiary-fixed-variant": "#534341",
+                    "on-background": "#1b1c1b",
+                    "secondary": "#775a19",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "display": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3 { font-family: 'Noto Serif', serif; }
+        .kicker { font-family: 'Manrope'; text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.75rem; font-weight: 700; color: #775a19; margin-bottom: 0.5rem; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fbf9f7]/70 backdrop-blur-xl flex justify-between items-center px-8 py-6 max-w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+<span class="text-2xl font-serif tracking-tighter text-[#7e534f]">La Preciosa</span>
+</div>
+<nav class="hidden md:flex gap-10">
+<a class="text-[#775a19] font-semibold font-label text-xs uppercase tracking-widest transition-colors duration-300" href="index.html">Atelier</a>
+<a class="text-[#1b1c1b] hover:text-[#775a19] font-label text-xs uppercase tracking-widest transition-colors duration-300" href="services.html">Services</a>
+<a class="text-[#1b1c1b] hover:text-[#775a19] font-label text-xs uppercase tracking-widest transition-colors duration-300" href="#">Academy</a>
+<a class="text-[#1b1c1b] hover:text-[#775a19] font-label text-xs uppercase tracking-widest transition-colors duration-300" href="#">Journal</a>
+</nav>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer">shopping_bag</span>
+<button class="hidden md:block bg-primary text-on-primary px-8 py-3 rounded-full text-xs font-bold uppercase tracking-widest hover:scale-95 transition-transform active:duration-150">Book Now</button>
+</div>
+</header>
+<main class="pt-0">
+<!-- Hero Section -->
+<section class="relative h-[839px] w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-90" data-alt="Luxurious high-end beauty salon interior with soft velvet pink chairs, gold accents, and large mirrors in a bright sunlit setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXMW9HB1Kizyto7gm3iHBVgWq6tKx85ui7MPOsJQTKioJYkRR-eT2H9GUnA3i7QyrTpbHlFa6ePi44ol9tPaq9GriQMrd_S89HWMDE1ybTtX55GHTmztJmzIxy7wc5Snza0cMH-_k8jzjXFEJBo_9G1yxGrtip3WPIQaxNbvp21ssDwqpvX-OBWc4Vw5lrRVcMU_STylJsF-yJCY8ksRSV2P85r58WMvyfG1VI1nZHUuKsxoNzY8KYzLAy6j54vN181j4PhOxvtII"/>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-surface"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl">
+<p class="kicker">The Art of Refinement</p>
+<h1 class="text-5xl md:text-8xl font-display text-on-surface mb-8 tracking-tighter leading-tight italic">
+                    La Preciosa <span class="block md:inline not-italic">Salon &amp; Academy</span>
+</h1>
+<p class="text-lg md:text-xl font-body text-on-surface/80 max-w-2xl mx-auto mb-12 font-light">
+                    Redefining Beauty, Empowering Artistry. Step into a sanctuary where editorial technique meets personalized luxury.
+                </p>
+<div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-full text-sm font-bold uppercase tracking-widest transition-all hover:bg-on-primary-container">Explore Atelier</button>
+<button class="border border-secondary/20 bg-surface/50 backdrop-blur-md text-secondary px-10 py-5 rounded-full text-sm font-bold uppercase tracking-widest transition-all hover:bg-surface">Join Academy</button>
+</div>
+</div>
+</section>
+<!-- Featured Services -->
+<section class="py-32 px-8 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-20">
+<div class="mb-8 md:mb-0">
+<p class="kicker">Exquisite Offerings</p>
+<h2 class="text-4xl md:text-6xl font-display leading-none">Curated <br/>Services</h2>
+</div>
+<div class="max-w-md">
+<p class="text-on-surface/60 leading-relaxed italic">Expertly crafted treatments designed to elevate your natural essence through modern innovation and timeless grace.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service Card 1 -->
+<div class="group bg-surface-container-low p-2 rounded-xl transition-all duration-500 hover:bg-surface-container-highest">
+<div class="overflow-hidden rounded-lg aspect-[4/5] mb-8">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of artistic editorial makeup application with soft rose tones and delicate gold leaf accents on a model's eyelids" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqUUVT3EkdvAJbUx6Lcky1OrzEzM8V1EqHztgbRaMe3EMc7_tYSrfVmUOYt8xy0jYvSktInOHNN1QI1yGA4qxzNzB7HQpymmv9xs5hroaZVLlc4zQkexeBuOK-rcOf3sLn5Jw2Y7F684hfBaQb75zeJkyowMSMe0C85TcTC0wo5fQ8z7-jg7lXjFzIe1m1LC1t6YpPODWXzuzBiRU-15Y1-Mw7aUsOXaK6KrgUhczaTjw6-iGrf5QpfTPGjeaINdSyy3UC4ek8KcQ"/>
+</div>
+<div class="px-6 pb-8">
+<div class="w-10 h-[1px] bg-secondary mb-4"></div>
+<h3 class="text-2xl mb-2 italic">Artistic Makeup</h3>
+<p class="text-sm text-on-surface/70 mb-6 leading-relaxed">From red carpet appearances to editorial shoots, our makeup artists create masterpieces that celebrate your unique features.</p>
+<a class="text-xs font-bold uppercase tracking-widest text-primary group-hover:underline underline-offset-8 transition-all" href="#">Details</a>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="group bg-surface-container-low p-2 rounded-xl transition-all duration-500 hover:bg-surface-container-highest translate-y-0 md:translate-y-12">
+<div class="overflow-hidden rounded-lg aspect-[4/5] mb-8">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Elegant manicured hands with intricate luxe nail art featuring minimalist gold foil patterns and nude polish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1iln_4-oVgO4UnAeBKsUPta9Vv2eoKMQb6EG3Sir9OSx71eyEAFazb79V2FgDJi4VnOGjntsHcc8E1REhbzqov4GG5EsOiRpbfs6bSChcvD8-aMr8DOlIB5COAZEshlP35KAZMOb3IygU_59znmq_n3xYezuzRARHr87SvuktA1BrdttuATnllN7NGM0Tj7hVI-0-LR-LakX_qBVUJiRcBTdoqroiBBckTM_L0KXYBNrlPyjkQ82Mzu4OlAwTicFVNtuFpHhvv6s"/>
+</div>
+<div class="px-6 pb-8">
+<div class="w-10 h-[1px] bg-secondary mb-4"></div>
+<h3 class="text-2xl mb-2 italic">Luxe Nail Art</h3>
+<p class="text-sm text-on-surface/70 mb-6 leading-relaxed">Elevate your fingertips with our signature nail couture, blending meticulous care with avant-garde design and premium materials.</p>
+<a class="text-xs font-bold uppercase tracking-widest text-primary group-hover:underline underline-offset-8 transition-all" href="#">Details</a>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="group bg-surface-container-low p-2 rounded-xl transition-all duration-500 hover:bg-surface-container-highest">
+<div class="overflow-hidden rounded-lg aspect-[4/5] mb-8">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="High-fashion hair styling with flowing soft waves and a brilliant shine, photographed in a professional studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWcOq-37ClIKiiPan-o9IH9uj5fBA-9tMufRNKYsUugnDmJUmYR7VmJCY5fd7fIGKTNgZnTY4_iQJWAOLTKL-5YSFDdJWC6F07ndfxYtA4HO49ZCGN9d16SmOiJyREnRQp9Kt_cav6X_mOdd4SvvUKFPb-kw3nO3KH1XD6WoGCHam29wXikOerWviGnlFdUsn2aEWZkPCEt1j6gE7nq0MKT_gXXy_PNMgCpPom4_jdWor1z-XgDG1h-xn_Mj-coPpy6ioscWt8dRI"/>
+</div>
+<div class="px-6 pb-8">
+<div class="w-10 h-[1px] bg-secondary mb-4"></div>
+<h3 class="text-2xl mb-2 italic">Signature Hair Styling</h3>
+<p class="text-sm text-on-surface/70 mb-6 leading-relaxed">Expert cutting, coloring, and styling that translates your vision into a stunning reality with movement and vitality.</p>
+<a class="text-xs font-bold uppercase tracking-widest text-primary group-hover:underline underline-offset-8 transition-all" href="#">Details</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Preview (Asymmetric Grid) -->
+<section class="py-32 bg-surface-container-low overflow-hidden">
+<div class="px-8 max-w-7xl mx-auto mb-16">
+<p class="kicker">Visual Poetry</p>
+<h2 class="text-4xl md:text-5xl font-display">The Gallery</h2>
+</div>
+<div class="flex flex-wrap md:flex-nowrap gap-4 px-4 h-[618px]">
+<div class="w-full md:w-1/4 h-full">
+<img class="w-full h-full object-cover rounded-sm" data-alt="Extreme close-up of high-fashion eye makeup with vibrant textures and crystal embellishments" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAimYxd-XucXdNRw5x3XFm9jK24IjRYHpXbm6-EYsVEbFZBdTpufIR-e4AKBc2gQv_w0RUQsvEooxN9pNhfNad3VgIlnCrUtJ21ulw7vyc6Wdjoa6ckTzuxDOSK9DTNr5KK_QaoOEhh7hlgcEa2hz0J6b8C-sF6UsdmODFiAN9n5l4mOJf5PQa18J1y2XBgwOa4YeJtnyjlwqxNKTgG7txJSvu5hXq5wAQvSXmuivq-XYfVkNQVaWfuKcFb_IO6eUvz8onvX4NEL3I"/>
+</div>
+<div class="w-full md:w-2/4 h-full -mt-12 md:mt-0">
+<img class="w-full h-full object-cover rounded-sm" data-alt="Full portrait of a bride with soft romantic hair styling and glowing makeup in natural soft light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl-ICLNRKt9yOkT9cECVJ5mM4q5uSTf7lBLLjwJ4O-A52dEKaJUNWfZ_jWUu5ylpnoC6PO26PAf769dSmRXsXuz-LhMH8C81fe--jUxb5WFrbQbBPrfdxuzxApgWFG_cuNZwSj5ALriMQxKbsSdCejZcgg5IbjOxmIyzc143yeKTfSlEwOgxYnUxx6pEQmg-suDKCXTeip7sjCzVmQ0U5MK7MFomASG7r8qhjpSIjGKW5o84QX1W_CnBwmIqbdr4bQcN6pyyg8TfU"/>
+</div>
+<div class="hidden md:block w-1/4 h-full mt-24 md:mt-24">
+<img class="w-full h-full object-cover rounded-sm" data-alt="Interior shot of salon tools and premium beauty products arranged elegantly on a marble table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnnTPDfyuyIHsCBju4RIgWlZ-2u8sADcZ8HEOy8BjUKIWDyet1WiVpsyAMYLmsQ3nxLI6Nvv1uyG2DFqIrzKo5RBwLcn9qg5Ms9L31WYvjjzM_T-huuVscOeePYz1DBe1yuqK8s8bGRYWGL-EOWwBn6ZNJ_i9FVGyjZHeSBdiNwXDfIE2ANaPXD-MpBXhN2rF5RdS-mLuIGmBIY2QDZGJCvhFgsmJR50vSah7-b3DAlRX7wrEsWjbnSD1BQtlJ8Kqyf9Rxbf10nx4"/>
+</div>
+</div>
+<div class="mt-20 text-center">
+<button class="group inline-flex items-center gap-3 text-sm font-bold uppercase tracking-widest text-secondary">
+                    View Complete Portfolio 
+                    <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Reviews & Testimonials -->
+<section class="py-32 px-8">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-20">
+<p class="kicker">Our Commendations</p>
+<h2 class="text-4xl md:text-5xl font-display">Voices of Elegance</h2>
+</div>
+<div class="space-y-12">
+<!-- Testimonial 1 -->
+<div class="relative p-12 bg-surface-container-highest rounded-2xl md:ml-12">
+<div class="absolute -left-6 top-10 w-24 h-24 rounded-full overflow-hidden border-4 border-surface">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling woman with stylish brunette hair and professional makeup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBc9Id_mWH46BD7cXC_URfj6cvwQOhElg5GlBCRpXl9dGb-HjUy-ElpP6zQMCPwUVz-_8JaOjfUcTCJKPFMHBKKoGotfbWcYv-5mJFRnMSLtjnhIZKHW_MfLbZa-HMVMA6OTClwgZGRr4aISAeDNmh7wnbZ_qvRr0nyhMOJY8UdVZYl0NjQr_jNWZgU7fU7iI0gmtWO28LQ1ljrfROg7KreJ8IhmsP-aMSOcQI7ltx3xTqpngDDKCZ8Y9tBY6-gMK7dqf6Dp-qtbSA"/>
+</div>
+<div class="flex gap-1 text-secondary mb-4 ml-12 md:ml-20">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-xl md:text-2xl font-display italic text-on-surface/90 mb-6 leading-relaxed ml-12 md:ml-20">
+                            "The experience at La Preciosa is unlike any other. They don't just provide a service; they create a moment of pure luxury that leaves you feeling transformed."
+                        </p>
+<div class="ml-12 md:ml-20">
+<p class="font-bold text-sm tracking-widest uppercase">Elena Rosetti</p>
+<p class="text-xs text-secondary italic">Editorial Model</p>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="relative p-12 bg-surface-container-lowest md:mr-12 md:text-right border border-outline-variant/10">
+<div class="absolute -right-6 top-10 w-24 h-24 rounded-full overflow-hidden border-4 border-surface">
+<img class="w-full h-full object-cover" data-alt="Portrait of a elegant woman with a gentle smile and sophisticated styling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt1qdWamnDCUQwxHCrTh_CrOA_KkXzMs8Vj_HnJ2HQcSgUeh9BBl4mrZYJ2QRbydIiwvc-NhS9tc6JV26GBRe2xRXKEAy5lLylza-tt7iSQuME_p0yep3wNcr-0by05WQqCN4xDdv4jx45PPbD-5O5H_fQm1xyRpj5hfBkRxvzFhO6cJOdsvDnLVHna7LhM_1xdAcLhfJ8FCWPLEe3dSNkpGDZBFTNL_oi3y8FIPa66x02-YAJMK0PwjJCYcyXgfXoEDjTopPjppc"/>
+</div>
+<div class="flex gap-1 text-secondary mb-4 md:justify-end mr-12 md:mr-20">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-xl md:text-2xl font-display italic text-on-surface/90 mb-6 leading-relaxed mr-12 md:mr-20">
+                            "I joined the Academy to refine my techniques, and it was the best investment of my career. The instructors are true masters of their craft."
+                        </p>
+<div class="mr-12 md:mr-20">
+<p class="font-bold text-sm tracking-widest uppercase">Sofia Martinez</p>
+<p class="text-xs text-secondary italic">Professional Artist</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Academy CTA Section -->
+<section class="py-32 bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2">
+<img class="rounded-xl shadow-2xl" data-alt="Behind the scenes of a beauty workshop with students focused on makeup application techniques in a clean professional studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQlnAsfoH8ay-2AcvbNzWSmg-6mJ6svKN2n6RIddXr2DJjJ3ckEUpafacMkwjM3B0pP9hpFjD1MU1gsoE6SwORya8fqa55gUZo-qtYa7iwLEWwzvsFTCbTwlq46PXvsiVN8R94SiYRVAsmOPmRj-SoPpZkHcax8PqEeI6paHyHZyf7yJH0h_gF1-ra9hG-SE26zP_e1IkwR7Zvnq2IaeJCChvszPLXwpcYjzrV_Vfb1HbSMMcwh8X-sUu1PsVQhqd-SimiB1zOEng"/>
+</div>
+<div class="w-full md:w-1/2">
+<p class="text-secondary-fixed text-xs font-bold uppercase tracking-[0.2em] mb-6">Master the Artistry</p>
+<h2 class="text-5xl font-display mb-8 leading-tight">The Academy Curriculum</h2>
+<p class="text-primary-fixed-dim text-lg mb-10 leading-relaxed font-light">
+                        Elevate your professional journey with our elite training programs. From foundational techniques to advanced editorial concepts, we empower the next generation of beauty masters.
+                    </p>
+<div class="grid grid-cols-2 gap-4 mb-12">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">verified</span>
+<span class="text-sm font-label uppercase tracking-wider">Certified</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">school</span>
+<span class="text-sm font-label uppercase tracking-wider">Expert Led</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">workspace_premium</span>
+<span class="text-sm font-label uppercase tracking-wider">Luxury Kits</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">trending_up</span>
+<span class="text-sm font-label uppercase tracking-wider">Career Path</span>
+</div>
+</div>
+<button class="bg-surface text-primary px-10 py-5 rounded-full text-sm font-bold uppercase tracking-widest hover:bg-primary-fixed transition-colors">Join Next Cohort</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fbf9f7] py-12 px-12 flex flex-col md:flex-row justify-between items-center gap-8 border-t border-outline-variant/10">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-serif italic text-2xl text-primary">La Preciosa</span>
+<p class="font-manrope text-sm tracking-tight text-on-surface/70">© 2024 La Preciosa Salon &amp; Academy. Crafted for Elegance.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-[#1b1c1b]/70 hover:text-[#7e534f] transition-all font-manrope text-sm tracking-tight" href="index.html">The Atelier</a>
+<a class="text-[#1b1c1b]/70 hover:text-[#7e534f] transition-all font-manrope text-sm tracking-tight" href="#">Academy Curriculum</a>
+<a class="text-[#1b1c1b]/70 hover:text-[#7e534f] transition-all font-manrope text-sm tracking-tight" href="#">Privacy Policy</a>
+<a class="text-[#1b1c1b]/70 hover:text-[#7e534f] transition-all font-manrope text-sm tracking-tight" href="contact.html">Contact</a>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">brand_awareness</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">photo_camera</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">alternate_email</span>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-[#fbf9f7]/90 backdrop-blur-md flex justify-around items-center pb-safe pt-2 px-4 z-50 shadow-[0_-10px_40px_rgba(27,28,27,0.04)]">
+<div class="flex flex-col items-center justify-center text-[#775a19] bg-[#7e534f]/5 rounded-full p-2 scale-110 transition-transform">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest mt-1">Atelier</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#7e534f]/60">
+<span class="material-symbols-outlined">content_cut</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest mt-1">Services</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#7e534f]/60">
+<span class="material-symbols-outlined">school</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest mt-1">Academy</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#7e534f]/60">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest mt-1">Book</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#785a1a",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dbdad8",
+                        "on-secondary-fixed-variant": "#5d4201",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#251817",
+                        "surface-container-high": "#eae8e6",
+                        "primary-fixed-dim": "#f1b9b4",
+                        "on-tertiary-container": "#524240",
+                        "surface-tint": "#7e534f",
+                        "on-primary-fixed-variant": "#643c39",
+                        "on-primary-container": "#633b38",
+                        "secondary-fixed": "#ffdea5",
+                        "secondary": "#775a19",
+                        "secondary-container": "#fed488",
+                        "inverse-primary": "#f1b9b4",
+                        "on-tertiary-fixed-variant": "#534341",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1b1c1b",
+                        "surface-bright": "#fbf9f7",
+                        "on-surface-variant": "#514442",
+                        "secondary-fixed-dim": "#e9c176",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#d5c2c0",
+                        "on-primary-fixed": "#311210",
+                        "error-container": "#ffdad6",
+                        "surface-container-low": "#f5f3f1",
+                        "outline": "#837472",
+                        "tertiary-fixed-dim": "#d8c1be",
+                        "primary": "#7e534f",
+                        "inverse-on-surface": "#f2f0ee",
+                        "on-surface": "#1b1c1b",
+                        "background": "#fbf9f7",
+                        "inverse-surface": "#30302f",
+                        "surface-variant": "#e4e2e0",
+                        "tertiary-container": "#c5afac",
+                        "tertiary": "#6c5a58",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#261900",
+                        "surface-container": "#efedec",
+                        "surface": "#fbf9f7",
+                        "surface-container-highest": "#e4e2e0",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#ffdad6",
+                        "tertiary-fixed": "#f5ddda",
+                        "primary-container": "#dda7a2"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "display": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-image-mask {
+            clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+        }
+        .grain-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 h-20 bg-[#fbf9f7]/70 backdrop-blur-md dark:bg-stone-950/70 z-50">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#7e534f] dark:text-[#DDA7A2]">menu</span>
+</div>
+<div class="font-['Noto_Serif'] text-xl tracking-[0.2em] uppercase text-stone-900 dark:text-stone-100">THE ATELIER</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#7e534f] dark:text-[#DDA7A2]">shopping_bag</span>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<!-- Hero Section -->
+<section class="px-6 md:px-12 lg:px-24 mb-24">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-1/2 order-2 md:order-1">
+<span class="font-label text-secondary text-sm tracking-[0.3em] uppercase mb-4 block">La Preciosa Salon &amp; Academy</span>
+<h1 class="font-display text-5xl md:text-7xl text-on-surface leading-tight mb-6">Curated Services</h1>
+<p class="font-body text-lg text-on-surface-variant max-w-md leading-relaxed">
+                        Experience a symphony of bespoke artistry where classical elegance meets modern innovation. Every treatment is a tailored masterpiece.
+                    </p>
+</div>
+<div class="w-full md:w-1/2 order-1 md:order-2">
+<div class="relative">
+<div class="absolute -top-4 -left-4 w-full h-full bg-surface-container-high rounded-full -z-10"></div>
+<img class="w-full aspect-[4/5] object-cover rounded-t-[120px] rounded-b-xl shadow-2xl" data-alt="close-up of a high-end luxury beauty salon interior with soft natural lighting, marble accents, and minimalist design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3NJ81OPJJlTS5C05COFeHE10BD6Uwgp8CWRQTcughznr4dzihS44Za2iXTD22jPQMkl7IK8L611b8d9e54LjgN4C0aEA279JKRXOGP2TPyDg00H5m8l7mEkxY2L2ksM6iGTxzPq9evjKnBtrdLl2eh09-I921cHCul79UddshLU5RWTvt1UUjwH1KONTzoOocMeFUqSSfsKVSpEuRnzlqtMJ8VfUL2QCE76r-R3obPxDQTjnvAL1AMj32MwVErCBlcEEtY6nRbM8"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Makeup -->
+<section class="mb-32">
+<div class="bg-surface-container-low py-24 px-6 md:px-12 lg:px-24">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<span class="font-label text-secondary text-xs tracking-[0.4em] uppercase mb-2 block">The Visage</span>
+<h2 class="font-display text-4xl md:text-5xl text-on-surface">Makeup Services</h2>
+</div>
+<p class="font-body text-on-surface-variant max-w-xs text-sm uppercase tracking-widest leading-loose">Defining features through a lens of editorial precision.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="group bg-surface p-8 transition-all duration-500 hover:shadow-xl">
+<div class="overflow-hidden mb-6">
+<img class="w-full aspect-square object-cover transition-transform duration-700 group-hover:scale-105" data-alt="ethereal bridal makeup look on a young woman with soft focus floral background and luminous skin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjrgNZ_oUip5rfCLXqmI94ucBsPc7vmItyeYJCZZHWQEBZQadMJVWBscvjjziqf2PpMjSI8qqBU6NfApmWliIS8m4nTjIP8s6wG9Y6Hsoh3ZzgFcs0OB0rWAZZfyJ-JWAD5X9AHvll-XhGEDetMThjZF8P9DJOxFw22HFdFlJ4BdxBqOPnILLbPdV6-v7LMT_M_Yc-BnDV5FuFTebvyk1m5kMuimEWiYoXAWuS3b_3yv1o2Ikco0aQHdzLG7-bMJwxL0dnJYGeRoY"/>
+</div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-display text-2xl">Bridal Makeup</h3>
+<span class="font-label font-bold text-primary">$150</span>
+</div>
+<button class="w-full py-4 rounded-full border border-outline-variant text-primary font-label text-xs tracking-widest uppercase hover:bg-primary hover:text-on-primary transition-all duration-300">Book Now</button>
+</div>
+<!-- Service 2 -->
+<div class="group bg-surface p-8 transition-all duration-500 hover:shadow-xl translate-y-8">
+<div class="overflow-hidden mb-6">
+<img class="w-full aspect-square object-cover transition-transform duration-700 group-hover:scale-105" data-alt="bold editorial fashion makeup with graphic eyeliner and metallic gold accents on high-fashion model" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSi6e5ugJ5bBGgUlDInQmZii45GTYOpHuhPw5Zon2BKwgDMUUx6fVhNAb431yxSFobNZP3iJFE_XeqhFZrh_p17xHuUqvCUCmJbJimAaj7ntm68LotrCFVu0efiHIjwgL2B6aEPpGnVBj6mSfOBoZgOOLN0D2PgGs8IIhfCV6g-HnueG-NoaNGXmKGzl-2bfvelbmD7MT9gEI6lQuFu8N2PcBhuimAqmzsx5Tan5ghf75HesJfQewUkHeU8TXBFWhhuwW_t1poPNQ"/>
+</div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-display text-2xl">Editorial/Fashion</h3>
+<span class="font-label font-bold text-primary">$200</span>
+</div>
+<button class="w-full py-4 rounded-full border border-outline-variant text-primary font-label text-xs tracking-widest uppercase hover:bg-primary hover:text-on-primary transition-all duration-300">Book Now</button>
+</div>
+<!-- Service 3 -->
+<div class="group bg-surface p-8 transition-all duration-500 hover:shadow-xl">
+<div class="overflow-hidden mb-6">
+<img class="w-full aspect-square object-cover transition-transform duration-700 group-hover:scale-105" data-alt="glamorous evening makeup look with dark smoky eyes and matte nude lips on elegant woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuxtMJVHuHWE8maIrMhS_Nh0kIHgjR_ehDZjo1mpVRedt-FDbixAn9uYFWY2BC3N_g1rISuSEvivWP92t1TmxWpXMddSgK20zwOU_jste97DnTTucCom0YQLqWB-MX9IMXq_d4xUTRhQJag6Ry_HHQMl6DdwS84aW_PnfdTl1xVIJYPdSpVVYir7jjC0Ywn9FCoeSDZ63fWfWdrYHYf8Ax8ZKx9FSWXdxq3kHQJJZE7PBjnGbiYU7Jec4fOp65eT0RJ4OW8bn1-88"/>
+</div>
+<div class="flex justify-between items-start mb-4">
+<h3 class="font-display text-2xl">Evening Glamour</h3>
+<span class="font-label font-bold text-primary">$120</span>
+</div>
+<button class="w-full py-4 rounded-full border border-outline-variant text-primary font-label text-xs tracking-widest uppercase hover:bg-primary hover:text-on-primary transition-all duration-300">Book Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Hair Artistry -->
+<section class="px-6 md:px-12 lg:px-24 mb-32">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<img class="w-full aspect-[3/4] object-cover editorial-image-mask shadow-2xl" data-alt="stylist performing a precision haircut on long wavy hair in a sun-drenched upscale salon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3V5Bw-VCj4b7EB59tJG4S9WZTp3MqxGWGXis3ETNrub2_2tz99YQC5qZS3tSXZOhJYUU5nB0EMeZslS3yiCaxGTPMFKr6SFZNWNhpVGFLBlGSFgFtD6M94MkTZ9N4OkUCVOUD57DqQRtNTAaPDgrbBWsMZ2bj72nAdwQPh6KFRph6PGKBxZITL8CSj7G5JVak5BwtyaT-sbJOsqg-1bhkdNI1DDV0ek0XQuPve7r3UzWmuwZLjPtBzIW8T07L2I4wbCrqxbgRJEU"/>
+<div class="absolute -bottom-10 -right-10 w-48 h-48 bg-primary-container rounded-full mix-blend-multiply opacity-20"></div>
+</div>
+<div>
+<span class="font-label text-secondary text-xs tracking-[0.4em] uppercase mb-2 block">The Silhouette</span>
+<h2 class="font-display text-4xl md:text-5xl text-on-surface mb-12">Hair Artistry</h2>
+<div class="space-y-10">
+<div class="flex justify-between items-end border-b border-surface-variant pb-4 group">
+<div>
+<h4 class="font-display text-xl mb-1 group-hover:text-primary transition-colors">Signature Cut &amp; Style</h4>
+<p class="font-body text-sm text-on-surface-variant">Includes custom consultation and finishing.</p>
+</div>
+<div class="text-right">
+<span class="font-label text-lg block mb-2">$95</span>
+<a class="text-[10px] uppercase tracking-widest font-bold text-secondary border-b border-secondary pb-0.5" href="#">Book Now</a>
+</div>
+</div>
+<div class="flex justify-between items-end border-b border-surface-variant pb-4 group">
+<div>
+<h4 class="font-display text-xl mb-1 group-hover:text-primary transition-colors">Balayage &amp; Color</h4>
+<p class="font-body text-sm text-on-surface-variant">Hand-painted dimension for natural radiance.</p>
+</div>
+<div class="text-right">
+<span class="font-label text-lg block mb-2">$180+</span>
+<a class="text-[10px] uppercase tracking-widest font-bold text-secondary border-b border-secondary pb-0.5" href="#">Book Now</a>
+</div>
+</div>
+<div class="flex justify-between items-end border-b border-surface-variant pb-4 group">
+<div>
+<h4 class="font-display text-xl mb-1 group-hover:text-primary transition-colors">Keratin Infusion</h4>
+<p class="font-body text-sm text-on-surface-variant">Intense smoothing treatment for lasting silkiness.</p>
+</div>
+<div class="text-right">
+<span class="font-label text-lg block mb-2">$250</span>
+<a class="text-[10px] uppercase tracking-widest font-bold text-secondary border-b border-secondary pb-0.5" href="#">Book Now</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Nail Atelier -->
+<section class="mb-32 bg-surface-container-highest/30 py-24">
+<div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
+<div class="text-center mb-16">
+<span class="font-label text-secondary text-xs tracking-[0.4em] uppercase mb-2 block">The Detail</span>
+<h2 class="font-display text-4xl md:text-5xl text-on-surface">Nail Atelier</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Nail Service 1 -->
+<div class="relative h-[450px] group overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="close-up of elegant minimalist manicure with nude polish and gold leaf detail on soft fabric background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlFTXFv_kRezvs4MAy3hhpXhxJSoC5_tGM7HDvzRhtEu9IFTdlmKYgDd1Td_26IDUf85kZQLBO3A1UXFSos_OLhYjKAU6eaOuk5_hu0A2iphcvRyOoHD9ZDVnKL4TKTNJEXS9p_wVv-weMKFGfFzDhsTdQnth-ieB0QwOXssSRMMHzdp4QdwRglfszqig2zpA_zC997nftS_-mrNzShXy5Fv6xdh5V8Tb41VLkbNqWMbEhVt33AnOmQRsrgVHcHTGOsCnotcORagM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full text-surface-bright">
+<h4 class="font-display text-2xl mb-1">Couture Manicure</h4>
+<p class="font-body text-sm opacity-80 mb-4">$60 — Precision grooming with luxury lacquer.</p>
+<button class="bg-surface-bright text-on-surface font-label text-[10px] uppercase tracking-[0.2em] px-6 py-3 rounded-full hover:bg-primary hover:text-on-primary transition-colors">Book Now</button>
+</div>
+</div>
+<!-- Nail Service 2 -->
+<div class="relative h-[450px] group overflow-hidden md:mt-12">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="intricate nail extension artistry with translucent textures and 3D architectural details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYyCd8mO8BcM93mFjcG80H7tDqmC9sPsk42zPZMxAxonv-6HX8wCPKBU-zTp6NSgLUw7wAqtSqwFJhfsITszjaDCYvOHK0pGdcuASUnX5N5y9KfRptdRNAs8J4HuRtuHSMcZwvWjAgWJe_c_vIt0WxHjKh3a0P57ZthPGCr4iykK-jOQRIYcH-k42npDxAGMem-weBy8b4ctqC8Sl5ZHhVjxehwmN-xg4vmJsONIljjL22m91wQipPgFtJt2OeLMI18dP0jS-zvi4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full text-surface-bright">
+<h4 class="font-display text-2xl mb-1">Artistry Extensions</h4>
+<p class="font-body text-sm opacity-80 mb-4">$90 — Architectural length and custom design.</p>
+<button class="bg-surface-bright text-on-surface font-label text-[10px] uppercase tracking-[0.2em] px-6 py-3 rounded-full hover:bg-primary hover:text-on-primary transition-colors">Book Now</button>
+</div>
+</div>
+<!-- Nail Service 3 -->
+<div class="relative h-[450px] group overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="luxury pedicure ritual with botanical elements and soft towels in an upscale spa setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYYNVAh7DgA6J29DxiJRWXtIxaOMXFntdlUTqXE7RpU-VC58iMh_wTPz3yIwXJNI-Sqhbb3HVjkrELhr044K78-3GSDT2tdhLAu_wJvh2Y8R7lDJVJbShrvwLFP3qiez9VtRly4BfMRqAmC_06KzIyoU3VDY8RFfiW1I8-W4il6zfibQAyApFIbsc8plYKkus-xMdrIQ9H7RoRe836NActXtWNEKFUPN32ZvHB_OJ_78hq6xIHw9TFW5fzaTOdC0JxIIAF573Cq6E"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full text-surface-bright">
+<h4 class="font-display text-2xl mb-1">Luxe Pedicure</h4>
+<p class="font-body text-sm opacity-80 mb-4">$75 — Rejuvenating ritual for essential care.</p>
+<button class="bg-surface-bright text-on-surface font-label text-[10px] uppercase tracking-[0.2em] px-6 py-3 rounded-full hover:bg-primary hover:text-on-primary transition-colors">Book Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Spa & Rituals -->
+<section class="px-6 md:px-12 lg:px-24 mb-32">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16">
+<div class="lg:w-1/3">
+<span class="font-label text-secondary text-xs tracking-[0.4em] uppercase mb-2 block">The Sanctuary</span>
+<h2 class="font-display text-4xl md:text-5xl text-on-surface mb-6">Spa &amp; Rituals</h2>
+<p class="font-body text-on-surface-variant leading-relaxed mb-8">
+                        Step into a realm of curated tranquility. Our rituals are designed to restore both spirit and skin through sensory immersion.
+                    </p>
+<div class="h-1 w-24 bg-primary-container"></div>
+</div>
+<div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Spa Item 1 -->
+<div class="bg-surface-container-low p-10 flex flex-col justify-between">
+<div>
+<h4 class="font-display text-2xl mb-4 italic">Radiance Facial</h4>
+<p class="font-body text-on-surface-variant mb-6">Advanced botanical extracts paired with manual sculpting for an immediate luminous glow.</p>
+<span class="font-label text-3xl text-primary">$130</span>
+</div>
+<button class="mt-8 font-label text-[10px] uppercase tracking-widest text-on-background flex items-center gap-2 group">
+                            Book This Ritual 
+                            <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+<!-- Spa Item 2 -->
+<div class="bg-surface-container-low p-10 flex flex-col justify-between">
+<div>
+<h4 class="font-display text-2xl mb-4 italic">Aromatherapy Massage</h4>
+<p class="font-body text-on-surface-variant mb-6">A curated blend of essential oils and rhythmic techniques to dissolve urban stress.</p>
+<span class="font-label text-3xl text-primary">$110</span>
+</div>
+<button class="mt-8 font-label text-[10px] uppercase tracking-widest text-on-background flex items-center gap-2 group">
+                            Book This Ritual 
+                            <span class="material-symbols-outlined text-sm group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Footer Call to Action -->
+<section class="px-6 md:px-12 lg:px-24 mb-12">
+<div class="max-w-7xl mx-auto bg-on-background text-surface-bright py-20 px-8 md:px-20 relative overflow-hidden rounded-3xl">
+<div class="relative z-10 text-center">
+<h2 class="font-display text-3xl md:text-4xl mb-6">Join The Member Club</h2>
+<p class="font-body text-surface-variant mb-10 max-w-xl mx-auto opacity-80">Receive exclusive invites to Atelier events, seasonal trend reports, and priority booking status.</p>
+<div class="flex flex-col md:flex-row max-w-md mx-auto gap-4">
+<input class="bg-transparent border-b border-surface-variant/30 py-3 px-2 text-surface-bright font-label text-xs tracking-widest focus:ring-0 focus:border-secondary w-full" placeholder="YOUR EMAIL" type="email"/>
+<button class="bg-secondary text-on-secondary-fixed font-label text-xs tracking-widest uppercase px-10 py-4 whitespace-nowrap hover:bg-secondary-container transition-colors">Join Now</button>
+</div>
+</div>
+<!-- Background Decorative Text -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-display text-[20vw] opacity-5 select-none pointer-events-none whitespace-nowrap">LA PRECIOSA</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-[#fbf9f7] dark:bg-stone-950 rounded-t-[32px] shadow-[0_-10px_40px_rgba(27,28,27,0.04)] md:hidden">
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 tap-highlight-transparent active:scale-90 transition-transform">
+<span class="material-symbols-outlined">content_cut</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest mt-1">Salon</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 tap-highlight-transparent active:scale-90 transition-transform">
+<span class="material-symbols-outlined">school</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest mt-1">Academy</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#7e534f] dark:text-[#DDA7A2] font-semibold tap-highlight-transparent active:scale-90 transition-transform">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest mt-1">Book</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-600 tap-highlight-transparent active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] uppercase tracking-widest mt-1">Profile</span>
+</div>
+</nav>
+<!-- Navigation Drawer (Desktop/Side) -->
+<aside class="fixed left-0 top-0 h-full w-[300px] z-[60] p-8 bg-[#fbf9f7] dark:bg-stone-950 rounded-r-3xl shadow-2xl hidden lg:flex flex-col justify-between transform -translate-x-full transition-transform duration-500 hover:translate-x-0">
+<div>
+<div class="mb-12">
+<h2 class="font-['Noto_Serif'] italic text-[#775a19] text-2xl">The Atelier</h2>
+</div>
+<nav class="space-y-6">
+<a class="flex items-center gap-4 text-stone-600 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:pl-6 transition-all duration-300" href="index.html">
+<span class="material-symbols-outlined">auto_awesome</span> Our Story
+                </a>
+<a class="flex items-center gap-4 text-stone-600 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:pl-6 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">history_edu</span> The Academy
+                </a>
+<a class="flex items-center gap-4 text-stone-600 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:pl-6 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">military_tech</span> Member Club
+                </a>
+<a class="flex items-center gap-4 text-stone-600 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:pl-6 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">redeem</span> Gift Cards
+                </a>
+<a class="flex items-center gap-4 text-stone-600 dark:text-stone-400 font-['Manrope'] text-sm tracking-wide hover:pl-6 transition-all duration-300" href="contact.html">
+<span class="material-symbols-outlined">mail</span> Contact
+                </a>
+</nav>
+</div>
+<div class="flex items-center gap-4 p-4 bg-stone-100 dark:bg-stone-900 rounded-2xl">
+<div class="w-10 h-10 rounded-full bg-primary-container"></div>
+<div>
+<p class="text-sm font-bold text-on-surface">Elegance Member</p>
+<p class="text-xs text-on-surface-variant">Tier: Gold</p>
+</div>
+</div>
+</aside>
+<div class="grain-overlay fixed inset-0"></div>
+</body></html>
